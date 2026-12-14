@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b122e" />
+      <stop offset="100%" stop-color="#170f2e" />
+    </linearGradient>
+    <linearGradient id="ring" x1="60" y1="60" x2="340" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" rx="28" fill="url(#bg)" />
+  <circle cx="200" cy="175" r="84" fill="#0f172a" stroke="url(#ring)" stroke-width="3" />
+  <circle cx="200" cy="155" r="34" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="2.5" />
+  <path
+    d="M142 232C152 204 174 192 200 192C226 192 248 204 258 232"
+    stroke="#a855f7"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <text
+    x="200"
+    y="320"
+    text-anchor="middle"
+    fill="#f8fafc"
+    font-family="Space Grotesk, Inter, sans-serif"
+    font-size="28"
+    font-weight="700"
+  >
+    MANOJ M
+  </text>
+  <text
+    x="200"
+    y="354"
+    text-anchor="middle"
+    fill="#22d3ee"
+    font-family="JetBrains Mono, monospace"
+    font-size="14"
+  >
+    CSE DIPLOMA GRADUATE
+  </text>
+  <text
+    x="200"
+    y="390"
+    text-anchor="middle"
+    fill="#94a3b8"
+    font-family="Inter, sans-serif"
+    font-size="13"
+  >
+    Erode, Tamil Nadu, India
+  </text>
+</svg>

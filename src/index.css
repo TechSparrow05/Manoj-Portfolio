@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #050816;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: auto;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-user-select: none;
+    user-select: none;
+    background: radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.08), transparent 45%),
+      radial-gradient(circle at 80% 70%, rgba(168, 85, 247, 0.08), transparent 45%), #050816;
+  }
+
+  input,
+  textarea {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+
+  img {
+    -webkit-user-drag: none;
+    pointer-events: auto;
+  }
+}
+
+@media print {
+  body {
+    display: none !important;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply min-w-0 rounded-2xl border border-cyan-400/20 bg-[#0a1026]/70 backdrop-blur-xl shadow-glass transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/45;
+    box-shadow: 0 8px 32px rgba(2, 6, 23, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+
+  .glass-card:hover {
+    box-shadow: 0 14px 40px rgba(34, 211, 238, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .glass-card-violet {
+    @apply min-w-0 rounded-2xl border border-purple-400/25 bg-[#0e102b]/70 backdrop-blur-xl shadow-glass transition-all duration-300 hover:-translate-y-1 hover:border-purple-400/50;
+    box-shadow: 0 8px 32px rgba(2, 6, 23, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+
+  .glass-card-violet:hover {
+    box-shadow: 0 14px 40px rgba(168, 85, 247, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-cyan-300 via-sky-300 to-purple-400 bg-clip-text text-transparent;
+    background-size: 200% auto;
+    animation: gradient-shift 6s ease infinite;
+  }
+
+  .section-shell {
+    @apply relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-7xl flex-col justify-center px-4 py-20 sm:px-6 sm:py-24 lg:px-10;
+  }
+
+  .badge-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3.5 py-1 font-mono text-xs uppercase tracking-wider text-cyan-300;
+  }
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #22d3ee, #a855f7);
+  border-radius: 9999px;
+}
